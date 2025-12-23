@@ -1,0 +1,63 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Form center */
+form {
+    width: 500px;
+    margin: auto;
+}
+
+/* Fieldset */
+fieldset {
+    background-color: #ffffff;
+    border: 2px solid #333;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Legend */
+legend h2 {
+    text-align: center;
+}
+
+/* Labels */
+label {
+    font-size: 14px;
+}
+
+/* Inputs, select, textarea */
+input, select, textarea {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+/* Radio & checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+/* Buttons */
+button {
+    padding: 8px 15px;
+    border: none;
+    background-color: #333;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* Headings */
+p {
+    margin-bottom: 5px;
+}

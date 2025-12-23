@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form>
+    <fieldset>
+        <legend>
+            <h2><mark>Student Registration Form</mark></h2>
+        </legend>
+
+        <!-- City -->
+        <label for="city"><b>Choose City</b></label><br><br>
+        <select id="city" name="city" required>
+            <option value="" disabled selected>Select City</option>
+            <option value="Karachi">Karachi</option>
+            <option value="Lahore">Lahore</option>
+            <option value="Islamabad">Islamabad</option>
+            <option value="Multan">Multan</option>
+        </select>
+
+        <br><br>
+
+        <!-- Course -->
+        <label for="course"><b>Select Course</b></label><br><br>
+        <select id="course" name="course" required>
+            <option value="" disabled selected>Select Course</option>
+            <option value="Web">Web Development</option>
+            <option value="Graphic">Graphic Designing</option>
+            <option value="AI">Artificial Intelligence</option>
+            <option value="Marketing">Digital Marketing</option>
+        </select>
+
+        <br><br>
+
+        <!-- Name -->
+        <label for="username"><b>Student Name</b></label><br><br>
+        <input type="text" id="username" name="username" placeholder="Enter your name" required>
+
+        <br><br>
+
+        <label for="fathername"><b>Father Name</b></label><br><br>
+        <input type="text" id="fathername" name="fathername" placeholder="Enter father name" required>
+
+        <br><br>
+
+        <!-- Email -->
+        <label for="email"><b>Email Address</b></label><br><br>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+        <br><br>
+
+        <!-- Phone -->
+        <label for="phone"><b>Contact Number</b></label><br><br>
+        <input type="tel" id="phone" name="phone" placeholder="03XXXXXXXXX" required>
+
+        <br><br>
+
+        <!-- DOB -->
+        <label for="dob"><b>Date of Birth</b></label><br><br>
+        <input type="date" id="dob" name="dob" required>
+
+        <br><br>
+
+        <!-- Gender -->
+        <p><b>Gender</b></p>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label><br>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <!-- Skills -->
+        <p><b>Select Skills</b></p>
+        <input type="checkbox" id="html" name="skills" value="HTML">
+        <label for="html">HTML</label><br>
+
+        <input type="checkbox" id="css" name="skills" value="CSS">
+        <label for="css">CSS</label><br>
+
+        <input type="checkbox" id="js" name="skills" value="JavaScript">
+        <label for="js">JavaScript</label>
+
+        <br><br>
+
+        <!-- Address -->
+        <label for="address"><b>Address</b></label><br><br>
+        <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your address"></textarea>
+
+        <br><br>
+
+        <!-- Profile Picture -->
+        <label for="picture"><b>Upload Picture</b></label><br><br>
+        <input type="file" id="picture" name="picture" accept=".jpg,.png,.jpeg" required>
+
+        <br><br>
+
+        <!-- Buttons -->
+        <button type="submit"><mark>Register</mark></button>
+        <button type="reset"><mark>Clear</mark></button>
+
+    </fieldset>
+</form>
+
+</body>
+</html>
